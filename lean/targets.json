@@ -24,6 +24,30 @@
           "value": "答案决定每个强伪完全数能否找到含互补除数对 $(1,n)$ 的表示。Wang 与 Zelinsky 的正整数幂构造以这样的见证为前提。"
         }
       },
+      "review": {
+        "boundary_cases": "The antecedent excludes 0 and 1. The complement involution fixes the square root of a square and exchanges 1 with n when n > 1.",
+        "correspondence": {
+          "conclusion": "There exists a complement-closed positive divisor set of sum 2n containing n.",
+          "correspondence": "The bilingual statements and Lean preserve positivity, both sum targets, the positive divisor sets, the complement involution, and separate quantification of the strong and extreme witnesses.",
+          "definitions": "Section 2, page 5 defines the sets S₀ and S₁ with respective sums n and 2n. Section 4, pages 15 and 18 defines strong and extreme strong pseudoperfection.",
+          "hypotheses": "The subject is a positive pseudoperfect integer with a complement-closed positive divisor set of sum 2n.",
+          "reviewer": "site-review-pahVB4nOwFeyBoxxvMFTmIizvmyj_v6_lEFXLCWyvf4",
+          "scope": "All strongly pseudoperfect integers in the paper’s sense. Q38 concerns the family 60·2^j, Q40 concerns near-perfect squares omitting the square root, Q41 asks for infinitely many strongly pseudoperfect squares, and Q42 asks whether the strong and near-perfect classes meet.",
+          "source_statement": "arXiv:2312.11661v4, section 4, printed page 18, Question 39, https://arxiv.org/html/2312.11661v4#Thmtheorem39. The same question is numbered 40 in v1–v3."
+        },
+        "dependencies": "The fixed target uses Mathlib.NumberTheory.Divisors. It independently compiled with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Natural integers with positivity enforced in q39Pseudoperfect, positive divisors as Nat.divisors, and positive proper divisors as Nat.properDivisors.",
+        "evidence": {
+          "audit_sha256": "3de77a423c480a728565c3e372153598a8beeec7e214f25bc80ab16841e9bdd4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "399d2d64b7dbd8ea7cf539bed4d100ee090fed8670e773357413af0a159797f0"
+        },
+        "nonvacuity": "The antecedent holds at n = 6 and n = 156. For 156, the full divisor sum is 392 and removing either {2,78} or {3,52,12,13} leaves 312.",
+        "preparer": "site-publication-22845fdc9b17586d3b144837af9c7d2375589ee0",
+        "reviewer": "site-review-pahVB4nOwFeyBoxxvMFTmIizvmyj_v6_lEFXLCWyvf4",
+        "source_sha256": "3a62d89bb349f2f12789bdf0bb25371060553d08e881d20623aa17c97a081942",
+        "target_digest": "0c43bd895a2d3f18c036f5c85fa39a28b4d14fb7938cdb13211768292d5b7638"
+      },
       "source": {
         "authors": [
           "Tim McCormack",
@@ -35,7 +59,7 @@
         "revision": "22845fdc9b17586d3b144837af9c7d2375589ee0",
         "sha256": "3a62d89bb349f2f12789bdf0bb25371060553d08e881d20623aa17c97a081942"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0c43bd895a2d3f18c036f5c85fa39a28b4d14fb7938cdb13211768292d5b7638"
     }
   }
