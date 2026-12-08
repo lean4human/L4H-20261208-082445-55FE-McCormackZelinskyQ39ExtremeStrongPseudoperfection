@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-082445-55FE-McCormackZelinskyQ39ExtremeStrongPseudoperfection",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is every strongly pseudoperfect positive integer $n$ extremely strongly pseudoperfect?\n\nA positive integer $n$ is pseudoperfect if some set $S_0$ of its positive proper divisors satisfies $\\sum_{d\\in S_0}d=n$. It is strongly pseudoperfect if it is pseudoperfect and has a set $S$ of positive divisors satisfying $\\sum_{d\\in S}d=2n$ and $d\\in S\\iff n/d\\in S$ for every positive divisor $d$ of $n$. It is extremely strongly pseudoperfect if it is pseudoperfect and has a set $T$ satisfying the same divisor, sum, and complement conditions with $n\\in T$.",
+          "title": "McCormack–Zelinsky Question 39 on extreme strong pseudoperfection",
+          "value": "The answer determines whether complementary divisor-sum representations with the pair $(1,n)$ exist throughout the strong class. That pair is the input for Wang and Zelinsky’s construction for positive powers."
+        },
+        "zh": {
+          "statement": "每个强伪完全正整数 $n$ 都是极强伪完全数吗？\n\n若正整数 $n$ 有一个正真除数集合 $S_0$，满足 $\\sum_{d\\in S_0}d=n$，则称 $n$ 为伪完全数。若 $n$ 是伪完全数，且有一个正除数集合 $S$，满足 $\\sum_{d\\in S}d=2n$，并且对 $n$ 的每个正除数 $d$ 都有 $d\\in S\\iff n/d\\in S$，则称 $n$ 为强伪完全数。若 $n$ 是伪完全数，且有一个满足相同除数、求和及互补封闭条件的集合 $T$，并且 $n\\in T$，则称 $n$ 为极强伪完全数。",
+          "title": "McCormack–Zelinsky 第 39 题：强伪完全数是否都是极强伪完全数",
+          "value": "答案决定每个强伪完全数能否找到含互补除数对 $(1,n)$ 的表示。Wang 与 Zelinsky 的正整数幂构造以这样的见证为前提。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Tim McCormack",
+          "Joshua Zelinsky"
+        ],
+        "locator": "arXiv:2312.11661v4, §4, p. 18, Question 39. The S₀ and S₁ conventions are in §2, p. 5. Strong pseudoperfection is defined in §4, p. 15, and extreme strong pseudoperfection just before Question 39. This is Question 40 in v1–v3.",
+        "path": "README.md",
+        "prior_credit": "Tim McCormack and Joshua Zelinsky posed the question in v1 (2023). Audrey Wang and Joshua Zelinsky, arXiv:2609.36068v3, §1, give two distinct complementary divisor-sum representations of 156. Both contain 156. Their Theorem 6 proves that a strongly pseudoperfect integer of the form 2^k p with p a Mersenne prime is perfect, so the full divisor set gives the extreme witness in that family. Their Theorem 5 assumes a witness containing the pair (1,n) and then proves the power construction. Section 4 invokes the universal implication as a hypothesis.",
+        "revision": "22845fdc9b17586d3b144837af9c7d2375589ee0",
+        "sha256": "3a62d89bb349f2f12789bdf0bb25371060553d08e881d20623aa17c97a081942"
+      },
+      "state": "preparing",
+      "target_digest": "0c43bd895a2d3f18c036f5c85fa39a28b4d14fb7938cdb13211768292d5b7638"
+    }
+  }
 }
