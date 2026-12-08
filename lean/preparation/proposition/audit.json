@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is excluded by positivity. The proper divisor set of 1 is empty and its sum is zero.",
+      "clause": "ordinary-pseudoperfection",
+      "conclusion": "The selected proper divisors sum to n.",
+      "definitions": "Nat.properDivisors enumerates positive proper divisors of nonzero n, and Finset counts each selected divisor once.",
+      "dependencies": "Mathlib.NumberTheory.Divisors provides the proper divisor finset. Finset.sum adds its selected entries over ℕ.",
+      "hypotheses": "The predicate includes 0 < n and takes the witness entirely from n.properDivisors, so the witness never uses n itself.",
+      "nonvacuity": "{1,2,3} witnesses the predicate at n = 6.",
+      "quantifiers": "Some finite set of proper divisors suffices for each positive n under consideration.",
+      "scope_and_credit": "McCormack and Zelinsky, arXiv:2312.11661v4, section 2, printed page 5, definition of S₀.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The pair {1,n} may be present or absent. For squares the square root is a singleton orbit.",
+      "clause": "strong-witness",
+      "conclusion": "The selected divisors form a union of complementary divisor orbits and sum to 2n.",
+      "definitions": "Nat.divisors is the finite set of all positive divisors for positive n. Natural division is exact on those divisors. The map d to n/d is an involution.",
+      "dependencies": "The local q39Pseudoperfect and q39StrongDivisorSum definitions and Mathlib divisor finsets.",
+      "hypotheses": "q39StronglyPseudoperfect conjoins q39Pseudoperfect with the existence of this witness.",
+      "nonvacuity": "At n = 6 the set {1,2,3,6} sums to 12 and contains both complete orbits.",
+      "quantifiers": "There is one strong witness S for each n satisfying the antecedent. The membership equivalence is quantified over all positive divisors of n.",
+      "scope_and_credit": "McCormack and Zelinsky, section 2, printed page 5, and section 4, printed page 15. The original definition explicitly includes ordinary pseudoperfection.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness S can be reused whenever n belongs to S. A square root, if selected, is still counted once.",
+      "clause": "extreme-witness",
+      "conclusion": "The extreme witness contains n and therefore contains its complementary divisor 1.",
+      "definitions": "The extreme predicate requires ordinary pseudoperfection and the same three S₁ conditions, with n included in T.",
+      "dependencies": "The same local predicates are used in the strong and extreme definitions.",
+      "hypotheses": "The required positivity follows from ordinary pseudoperfection.",
+      "nonvacuity": "The full divisor set of any perfect number is an extreme witness. Removing n leaves an ordinary pseudoperfect witness.",
+      "quantifiers": "The conclusion existentially quantifies its own witness T.",
+      "scope_and_credit": "McCormack and Zelinsky, section 4, printed page 18, paragraph immediately before Question 39.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All positive n meeting the antecedent are in scope, including odd numbers and squares.",
+      "clause": "universal-question",
+      "conclusion": "For the same n, there exists a complement-closed divisor set of sum 2n containing n.",
+      "definitions": "The antecedent and consequent use the two source predicates with independently bound witnesses.",
+      "dependencies": "The frozen file imports Mathlib.NumberTheory.Divisors. The proposition elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "Ordinary pseudoperfection and the existence of a complement-closed divisor set of sum 2n.",
+      "nonvacuity": "The perfect number 6 and the nonperfect number 156 supply instances. For 156, omitting {2,78} from the full divisor set gives an extreme witness.",
+      "quantifiers": "The implication is universal over natural n, with positivity enforced by its antecedent.",
+      "scope_and_credit": "Tim McCormack and Joshua Zelinsky, section 4, Question 39 in v4 and Question 40 in v1–v3. Wang and Zelinsky give partial results and use the general implication conditionally.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "399d2d64b7dbd8ea7cf539bed4d100ee090fed8670e773357413af0a159797f0",
+  "repository": "lean4human/L4H-20261208-082445-55FE-McCormackZelinskyQ39ExtremeStrongPseudoperfection",
+  "reviewer_operation": "site-review-pahVB4nOwFeyBoxxvMFTmIizvmyj_v6_lEFXLCWyvf4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the fixed v4 paper, sections 2 and 4, against the original v1 question and its v2 and v3 numbering. I compared the English and Chinese text and the frozen manuscript against the registered Lean bytes and independently compiled those bytes. The positive proper divisor witness, the positive divisor sum of 2n, the complement equivalence, and membership of n in the separately quantified conclusion exhaust Question 39. The cited power construction requires an extreme witness as input. The cited Mersenne-prime result is a special case. No full solution was located in the fixed TrureTuring archive or in the checked literature.",
+  "source_digest": "3a62d89bb349f2f12789bdf0bb25371060553d08e881d20623aa17c97a081942",
+  "target_id": "proposition"
+}
